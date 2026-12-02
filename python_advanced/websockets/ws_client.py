@@ -15,7 +15,7 @@ async def connect_and_send(uri: str, text: str) -> str:
 
 
 async def main():
-    response = await connect_and_send("ws://localhost:8765", "Hello Websocket")
+    response = await connect_and_send("ws://localhost:8765", "Hello WebSocket")
     print(response, end="")
 
 if __name__ == "__main__":
